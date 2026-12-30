@@ -11,6 +11,7 @@ This is a study project on CSS animations, based on content from the [DevClub](h
 - Each flavor is an `.item` block, and only the one with the `active` class is visible
 - The **<** and **>** buttons move that class with JavaScript; after the last flavor, the showcase returns to the first
 - When a block appears, the CSS triggers the `toActive` animation, defined with `@keyframes`
+- People who prefer less motion (`prefers-reduced-motion`) see the change without animation
 - The background color comes from the `--background` CSS variable, declared on each block in the HTML
 
 ## Tech stack
@@ -45,12 +46,6 @@ Copy an `.item` block in `index.html` and change the title, color and images. Th
     <img src="./assets/img/Grape-soda.png" alt="Grape soda can" class="refrigerante">
 </div>
 ```
-
-## Next steps
-
-- [ ] Adjust the title size on phones, where it gets cut off
-- [ ] Fix the alternative text for avocado and orange, which still mentions strawberry
-- [ ] Respect `prefers-reduced-motion`
 
 ## Credits
 

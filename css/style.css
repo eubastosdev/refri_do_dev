@@ -76,19 +76,30 @@
     color: #333;
 }
 
+/* Sem o "to", a animação termina na posição definida em cada elemento. */
 @keyframes toActive {
     from {
         top: 100%;
         opacity: 0;
-    }
-
-    to {
-        top: 50%;
-        opacity: 1;
     }
 }
 
 .item.active .fruit,
 .item.active .title {
     animation: toActive 0.5s ease-in-out;
+}
+
+/* Em telas estreitas, o nome diminui e sobe, para não ficar cortado nem atrás da lata. */
+@media (max-width: 900px) {
+    .item .title {
+        top: 14%;
+        font-size: min(12rem, 20vw);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .item.active .fruit,
+    .item.active .title {
+        animation: none;
+    }
 }
