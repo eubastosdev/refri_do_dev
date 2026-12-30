@@ -11,6 +11,7 @@ Projeto de estudo de animações em CSS, desenvolvido a partir de um conteúdo d
 - Cada sabor é um bloco `.item`, e só o que tem a classe `active` aparece
 - Os botões **<** e **>** movem essa classe com JavaScript; depois do último sabor, a vitrine volta ao primeiro
 - Quando o bloco aparece, o CSS dispara a animação `toActive`, definida com `@keyframes`
+- Quem prefere menos movimento (`prefers-reduced-motion`) vê a troca sem animação
 - A cor de fundo vem da variável CSS `--background`, declarada em cada bloco no HTML
 
 ## Tecnologias
@@ -45,12 +46,6 @@ Copie um bloco `.item` no `index.html` e troque o título, a cor e as imagens. O
     <img src="./assets/img/Uva-refrigerante.png" alt="Lata de refrigerante de uva" class="refrigerante">
 </div>
 ```
-
-## Próximos passos
-
-- [ ] Ajustar o tamanho do título em celulares, onde ele fica cortado
-- [ ] Corrigir os textos alternativos de abacate e laranja, que ainda falam em morango
-- [ ] Respeitar `prefers-reduced-motion`
 
 ## Créditos
 
