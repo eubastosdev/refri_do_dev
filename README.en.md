@@ -40,9 +40,9 @@ Copy an `.item` block in `index.html` and change the title, color and images. Th
 
 ```html
 <div class="item" style="--background:#6A4BC4">
-    <div class="title">Uva</div>
-    <img src="./assets/img/Uva-refrigerante-foregroundBlur.png" alt="Uvas" class="fruit">
-    <img src="./assets/img/Uva-refrigerante.png" alt="Lata de refrigerante de uva" class="refrigerante">
+    <div class="title">Grape</div>
+    <img src="./assets/img/Grape-soda-foregroundBlur.png" alt="Grapes" class="fruit">
+    <img src="./assets/img/Grape-soda.png" alt="Grape soda can" class="refrigerante">
 </div>
 ```
 
